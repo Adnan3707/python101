@@ -11,3 +11,9 @@ for x in range(1,11):
 
 for x in reversed(range(1,11)):
     print(x)
+    
+#  Break and Continue
+for i in range(1,10):
+    if i == 3:
+        continue
+    print(i)
